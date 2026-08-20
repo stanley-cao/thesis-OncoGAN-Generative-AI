@@ -1,0 +1,14 @@
+chrom1	start1	end1	chrom2	start2	end2	strand1	strand2	svclass	id	allele	donor_id	tumor	sv_id
+1	40325300	40325301	1	40492427	40492428	-	-	t2tINV	cna0	major	sim1	Breast-AdenoCa	sv0
+2	113614779	113614780	2	117866651	117866652	+	+	h2hINV	cna1	minor	sim1	Breast-AdenoCa	sv1
+2	242665096	242665097	2	243199373	243199374	-	+	DUP	cna2	major	sim1	Breast-AdenoCa	sv2
+5	124624500	124624501	5	124971150	124971151	+	+	h2hINV	cna5	major	sim1	Breast-AdenoCa	sv3
+8	1	2	8	64021599	64021600	-	+	DUP	cna8	major	sim1	Breast-AdenoCa	sv4
+11	1	111409811	15	54180431	102149430	+	+	TRA	cna12,cna22	minor,major	sim1	Breast-AdenoCa	sv5
+12	44120808	44120809	12	46796602	46796603	-	+	DUP	cna14	major	sim1	Breast-AdenoCa	sv6
+12	108120456	108120457	12	108447439	108447440	-	+	DUP	cna16	major	sim1	Breast-AdenoCa	sv7
+15	54055229	54055230	15	54180430	54180431	-	+	DUP	cna21	major	sim1	Breast-AdenoCa	sv8
+20	14960313	14960314	20	62994354	62994355	-	+	DUP	cna28	major	sim1	Breast-AdenoCa	sv9
+20	14960313	14960314	20	62994354	62994355	+	-	DEL	cna28	minor	sim1	Breast-AdenoCa	sv10
+22	1	2	22	51304566	51304567	+	-	DEL	cna31	minor	sim1	Breast-AdenoCa	sv11
+X	118970614	118970615	X	119223805	119223806	-	-	t2tINV	cna32	minor	sim1	Breast-AdenoCa	sv12
